@@ -1,0 +1,7 @@
+imagen-pytorch==1.24.2
+accelerate
+torch
+torchvision
+numpy
+matplotlib
+jupyter
